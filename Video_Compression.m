@@ -7,7 +7,7 @@ GOP = 30; % I-frame every 30 frames
 Qp_values = [5, 10, 20, 30, 40]; 
 tic;
 % Ensure this path is correct for your system
-videoPath = 'C:\Users\Abhishek Sharma\OneDrive\Desktop\Multimedia\Video compression\input\input.mp4';
+videoPath = 'input.mp4';
 videoObj = VideoReader(videoPath);
 
 fprintf("Loading frames into memory...\n");
